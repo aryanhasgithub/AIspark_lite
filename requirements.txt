@@ -1,0 +1,15 @@
+edge-tts
+pygame
+SpeechRecognition
+pyjokes
+wikipedia
+pyaudio
+opencv-python
+google-genai
+pillow
+pandas
+numpy
+openwakeword
+onnxruntime
+python-dotenv
+requests
